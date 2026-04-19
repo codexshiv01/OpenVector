@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+*.exe
+*.obj
+*.o
+*.zip
+vcpkg/
+server/third_party/boost_1_86_0/
+server/third_party/trezor-crypto/
+server/third_party/nanopb/
+server/third_party/trezor-firmware-tmp/
+boost_1_86_0.zip
+w64devkit.zip

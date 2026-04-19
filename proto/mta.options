@@ -1,0 +1,4 @@
+mta.OTSetup.sender_public_point     max_size:65
+mta.OTResponse.receiver_public_point max_size:65
+mta.OTEncryptedPayload.encrypted_m0  max_size:32
+mta.OTEncryptedPayload.encrypted_m1  max_size:32
